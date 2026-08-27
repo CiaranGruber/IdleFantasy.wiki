@@ -6,7 +6,7 @@ In the wiki, there are two main types of pages - static wiki pages and dynamic w
 
 - [Static wiki pages](#static-wiki-pages)
     - [How static pages are organised in the codebase](#how-static-pages-are-organised-in-the-codebase)
-    - [Updating &amp; adding static pages](#updating-adding-static-pages)
+    - [Updating & adding static pages](#updating-adding-static-pages)
 - [Dynamically-generated wiki pages](#dynamically-generated-wiki-pages)
     - [How dynamic pages are organised in the codebase](#how-dynamic-pages-are-organised-in-the-codebase)
     - [Adding new dynamically-generated pages](#adding-new-dynamically-generated-pages)
@@ -23,7 +23,7 @@ Generally, you should choose static pages for any game content for which the num
 
 Static pages, like all pages, typically feature a generator function and get added to the page directory and hierarchy in the dedicated `add_static_pages()` function in `pages.py`. Most static pages should be both in the page hierarchy and the directory, however some, like the sidebar, are only in the page directory.
 
-### Updating &amp; adding static pages
+### Updating & adding static pages
 
 If you wish to update an existing static page, this is usually pretty simple. Generally, I'd recommend exploring the `add_static_pages()` function to find the relevant page and then navigate to the generator function to see how it is generated, along with the associated template. Here, you can make edits as necessary.
 
@@ -66,4 +66,4 @@ As a guide, you can use the following checklist when adding new dynamically-gene
 
 #### Tip: Footer tables
 
-If you have a specific section of the game which has a lot of dynamically generated links (e.g. Combat which encompasses bosses, enemies, &amp; dungeons), it's often worthwhile to create a set of footer links which you can see an example of with `gen_combat_footer()` - Note this generator function does not have a dedicated page as it is a component of other pages.
+If you have a specific section of the game which has a lot of dynamically generated links (e.g. Combat which encompasses bosses, enemies, & dungeons), it's often worthwhile to create a set of footer links which you can see an example of with `gen_combat_footer()` - Note this generator function does not have a dedicated page as it is a component of other pages.

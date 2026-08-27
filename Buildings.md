@@ -91,8 +91,8 @@ Enables effects from specific capes even when not equipped.
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
 | 1 | 50 | 150,000 | 500× [Oak Plank](Fletching#oak_plank), 200× Carved Stone, 1,000× [Steel Nail](Smithing#steel_nail) | Passive bonuses from Tier 1 (Gathering) capes are active |
-| 2 | 75 | 600,000 | 800× [Willow Plank](Fletching#willow_plank), 400× Stone Block, 2,000× [Steel Nail](Smithing#steel_nail) | Passive bonuses from Tier 1 &amp; 2 (Gathering, Artisan) capes are active |
-| 3 | 90 | 2,000,000 | 1,200× [Yew Plank](Fletching#yew_plank), 800× Stone Block, 3,000× [Mithril Nail](Smithing#mithril_nail) | Passive bonuses from all owned capes (Gathering, Artisan, Combat &amp; Guild) are active |
+| 2 | 75 | 600,000 | 800× [Willow Plank](Fletching#willow_plank), 400× Stone Block, 2,000× [Steel Nail](Smithing#steel_nail) | Passive bonuses from Tier 1 & 2 (Gathering, Artisan) capes are active |
+| 3 | 90 | 2,000,000 | 1,200× [Yew Plank](Fletching#yew_plank), 800× Stone Block, 3,000× [Mithril Nail](Smithing#mithril_nail) | Passive bonuses from all owned capes (Gathering, Artisan, Combat & Guild) are active |
 
 ---
 

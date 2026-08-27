@@ -14,7 +14,7 @@ The XP you receive doing the Local Market trading route depends on your mercanti
 | --- | --- | --- |
 | 1-10 | 900-1,500 | 1,200 |
 | 10-20 | 1,200-2,100 | 1,650 |
-| &gt;20 | 1,500-2,400 | 1,950 |
+| >20 | 1,500-2,400 | 1,950 |
 
 ## Coin returns
 
@@ -24,4 +24,4 @@ Like XP, the coins you receive depends on your mercantile level and are shown in
 | --- | --- | --- |
 | 1-10 | 600-3,960 | 2,280 |
 | 10-20 | 780-4,380 | 2,580 |
-| &gt;20 | 840-4,680 | 2,760 |
+| >20 | 840-4,680 | 2,760 |

@@ -76,8 +76,8 @@ To build the wiki, you'll need to set up an appropriate Python environment in th
 | Platform | Shell      | Command to activate virtual environment   |
 | -------- | ---------- | ----------------------------------------- |
 | POSIX    | bash/zsh   | ```$ source .venv/bin/activate```        |
-| Windows  | cmd.exe    | ```C:\&gt; .venv\Scripts\activate.bat```    |
-| Windows  | Powershell | ```PS C:\&gt; .venv\Scripts\Activate.ps1``` |
+| Windows  | cmd.exe    | ```C:\> .venv\Scripts\activate.bat```    |
+| Windows  | Powershell | ```PS C:\> .venv\Scripts\Activate.ps1``` |
 
 ### 2. Install dependencies / required packages
 ```bash

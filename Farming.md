@@ -1,4 +1,4 @@
-# <img class="text" src="image_4.png" alt="" style="box-sizing: border-box;margin: 0;padding: 0;--navy: #1b2437;--navy-dark: #111927;--sidebar-bg: #1a2535;--sidebar-hover: rgba(255, 255, 255, 0.08);--gold: #e8a020;--gold-light: #f5b83a;--content-bg: #f8f8f6;--content-card: #ffffff;--text: #2a2a2a;--text-muted: #666;--link: #2563a8;--link-hover: #1a4a85;--sidebar-text: #b8cfe8;--sidebar-active: #ffffff;--border: #dde1e8;--table-head-bg: #2c3e50;--table-head-fg: #ffffff;--table-alt: #f0f4f8;--table-border: #d0d8e4;--h1-accent: #e8a020;--radius: 4px;--sidebar-width: 230px;--header-height: 56px;display: inline-block;height: 1.25em;vertical-align: text-bottom;"> Farming
+# <img src='image_4.png' alt='' class='text'> Farming
 
 Plant seeds in up to **8 patches** and return after the growth time to harvest. A [Garden](Buildings#garden) building adds up to 2 more patches and the **Grand Monument** provides another additional patch
 
@@ -21,7 +21,7 @@ Plant seeds in up to **8 patches** and return after the growth time to harvest. 
 | 🌟 Starfruit | 95 | Starfruit Seed | 2500 | 23h | 265 | 1900 | 3–4 |
 | 🪷 Void Lotus | 99 | Void Lotus Seed | 4000 | 24h | 300 | 2000 | 1–3 |
 
-Seeds can be purchased from the **Shop** under Seeds &amp; Farming or by [stealing](Thieving) them from NPCs.
+Seeds can be purchased from the **Shop** under Seeds & Farming or by [stealing](Thieving) them from NPCs.
 
 ## Hoes
 
@@ -60,8 +60,8 @@ Farmers whisper of a rare, unusual seed -- unlike any other. It has been known t
 
 Its true nature is unclear. Those who have found one speak only in riddles.
 
-&gt; "I planted it and waited. I am still waiting."
-&gt; "The notes it left me were unsettling."
-&gt; "I climbed. I will say no more."
+> "I planted it and waited. I am still waiting."
+> "The notes it left me were unsettling."
+> "I climbed. I will say no more."
 
 Obtaining one requires patience. A lucky harvest may be all it takes. Plant it in any empty patch when you are ready. Do not expect a quick answer.

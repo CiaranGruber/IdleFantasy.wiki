@@ -2,7 +2,7 @@
 
 The Shop lets you buy materials and equipment directly with coins.
 
-## Ores &amp; Materials
+## Ores & Materials
 
 Raw materials for smithing and crafting
 
@@ -22,7 +22,7 @@ Raw materials for smithing and crafting
 | Runite Ore | 500 | Unlimited | — |
 
 
-## Logs &amp; Wood
+## Logs & Wood
 
 Logs for fletching and crafting
 
@@ -37,7 +37,7 @@ Logs for fletching and crafting
 | Redwood Logs | 500 | Unlimited | — |
 
 
-## Seeds &amp; Farming
+## Seeds & Farming
 
 Seeds for growing crops on your farm
 

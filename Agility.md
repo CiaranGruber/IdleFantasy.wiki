@@ -1,4 +1,4 @@
-# <img class="text" src="image_16.png" alt="" style="box-sizing: border-box;margin: 0;padding: 0;--navy: #1b2437;--navy-dark: #111927;--sidebar-bg: #1a2535;--sidebar-hover: rgba(255, 255, 255, 0.08);--gold: #e8a020;--gold-light: #f5b83a;--content-bg: #f8f8f6;--content-card: #ffffff;--text: #2a2a2a;--text-muted: #666;--link: #2563a8;--link-hover: #1a4a85;--sidebar-text: #b8cfe8;--sidebar-active: #ffffff;--border: #dde1e8;--table-head-bg: #2c3e50;--table-head-fg: #ffffff;--table-alt: #f0f4f8;--table-border: #d0d8e4;--h1-accent: #e8a020;--radius: 4px;--sidebar-width: 230px;--header-height: 56px;display: inline-block;height: 1.25em;vertical-align: text-bottom;"> Agility
+# <img src='image_16.png' alt='' class='text'> Agility
 
 Agility reduces session time across **all skills**. Higher levels mean faster sessions everywhere.
 
@@ -42,7 +42,7 @@ There are 15 courses. Success rate scales with how far your level exceeds the re
 | Divine Course | 80 | 790 | ~1,422 | ~85,320 |
 | Transcendent Course | 90 | 1000 | ~1,800 | ~108,000 |
 
-&gt; XP estimates assume ~90% success rate. At the exact level requirement success rate is 80%; it reaches 95% when your level is 8 above the requirement.
+> XP estimates assume ~90% success rate. At the exact level requirement success rate is 80%; it reaches 95% when your level is 8 above the requirement.
 
 ## Grappling Hooks
 

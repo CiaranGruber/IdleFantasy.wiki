@@ -1,4 +1,4 @@
-# <img class="text" src="image_7.png" alt="" style="box-sizing: border-box;margin: 0;padding: 0;--navy: #1b2437;--navy-dark: #111927;--sidebar-bg: #1a2535;--sidebar-hover: rgba(255, 255, 255, 0.08);--gold: #e8a020;--gold-light: #f5b83a;--content-bg: #f8f8f6;--content-card: #ffffff;--text: #2a2a2a;--text-muted: #666;--link: #2563a8;--link-hover: #1a4a85;--sidebar-text: #b8cfe8;--sidebar-active: #ffffff;--border: #dde1e8;--table-head-bg: #2c3e50;--table-head-fg: #ffffff;--table-alt: #f0f4f8;--table-border: #d0d8e4;--h1-accent: #e8a020;--radius: 4px;--sidebar-width: 230px;--header-height: 56px;display: inline-block;height: 1.25em;vertical-align: text-bottom;"> Cooking
+# <img src='image_7.png' alt='' class='text'> Cooking
 
 Cook raw ingredients into food that restores HP in combat.
 
@@ -61,79 +61,79 @@ The level ranges for each tier and the associated tools are defined as below:
 
 The exact multiplier you get applied to your tool efficiency depends on the tier difference as calculated using the formula: $`Tier\ difference = tool\ tier - item\ tier`$. The tool efficiency is multiplied as per the table below (— indicates no mult applied)
 
-<table class="small" style="box-sizing: border-box;margin: 0;padding: 0;--navy: #1b2437;--navy-dark: #111927;--sidebar-bg: #1a2535;--sidebar-hover: rgba(255, 255, 255, 0.08);--gold: #e8a020;--gold-light: #f5b83a;--content-bg: #f8f8f6;--content-card: #ffffff;--text: #2a2a2a;--text-muted: #666;--link: #2563a8;--link-hover: #1a4a85;--sidebar-text: #b8cfe8;--sidebar-active: #ffffff;--border: #dde1e8;--table-head-bg: #2c3e50;--table-head-fg: #ffffff;--table-alt: #f0f4f8;--table-border: #d0d8e4;--h1-accent: #e8a020;--radius: 4px;--sidebar-width: 230px;--header-height: 56px;width: inherit;">
-        <thead style="box-sizing: border-box;margin: 0;padding: 0;">
-            <tr style="box-sizing: border-box;margin: 0;padding: 0;">
-                <th colspan="2" style="box-sizing: border-box;margin: 0;padding: 0;"></th>
-                <th colspan="6" style="box-sizing: border-box;margin: 0;padding: 0;text-align: center">Tool tier</th>
+<table class="small">
+        <thead>
+            <tr>
+                <th colspan="2"></th>
+                <th colspan="6" style="text-align: center">Tool tier</th>
             </tr>
-            <tr style="box-sizing: border-box;margin: 0;padding: 0;">
-                <th colspan="2" style="box-sizing: border-box;margin: 0;padding: 0;"></th>
-                <th style="box-sizing: border-box;margin: 0;padding: 0;">1</th>
-<th style="box-sizing: border-box;margin: 0;padding: 0;">2</th>
-<th style="box-sizing: border-box;margin: 0;padding: 0;">3</th>
-<th style="box-sizing: border-box;margin: 0;padding: 0;">4</th>
-<th style="box-sizing: border-box;margin: 0;padding: 0;">5</th>
-<th style="box-sizing: border-box;margin: 0;padding: 0;">6</th>
+            <tr>
+                <th colspan="2"></th>
+                <th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
             </tr>
         </thead>
-        <tbody style="box-sizing: border-box;margin: 0;padding: 0;">
-            <tr style="box-sizing: border-box;margin: 0;padding: 0;">
-                <th rowspan="6" style="box-sizing: border-box;margin: 0;padding: 0;vertical-align: middle">
-                        <span style="box-sizing: border-box;margin: 0;padding: 0;writing-mode: vertical-lr;transform: rotate(180deg)">Item Tier</span>
+        <tbody>
+            <tr>
+                <th rowspan="6" style="vertical-align: middle">
+                        <span style="writing-mode: vertical-lr; transform: rotate(180deg)">Item Tier</span>
                     </th>
-<th style="box-sizing: border-box;margin: 0;padding: 0;">1</th>
-                <td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×1.25</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×1.5</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×1.75</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×2.0</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×2.25</td>
+<th>1</th>
+                <td>—</td>
+<td>×1.25</td>
+<td>×1.5</td>
+<td>×1.75</td>
+<td>×2.0</td>
+<td>×2.25</td>
             </tr>
-<tr style="box-sizing: border-box;margin: 0;padding: 0;">
-                <th style="box-sizing: border-box;margin: 0;padding: 0;">2</th>
-                <td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×1.25</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×1.5</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×1.75</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×2.0</td>
+<tr>
+                <th>2</th>
+                <td>—</td>
+<td>—</td>
+<td>×1.25</td>
+<td>×1.5</td>
+<td>×1.75</td>
+<td>×2.0</td>
             </tr>
-<tr style="box-sizing: border-box;margin: 0;padding: 0;">
-                <th style="box-sizing: border-box;margin: 0;padding: 0;">3</th>
-                <td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×1.25</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×1.5</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×1.75</td>
+<tr>
+                <th>3</th>
+                <td>—</td>
+<td>—</td>
+<td>—</td>
+<td>×1.25</td>
+<td>×1.5</td>
+<td>×1.75</td>
             </tr>
-<tr style="box-sizing: border-box;margin: 0;padding: 0;">
-                <th style="box-sizing: border-box;margin: 0;padding: 0;">4</th>
-                <td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×1.25</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×1.5</td>
+<tr>
+                <th>4</th>
+                <td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>×1.25</td>
+<td>×1.5</td>
             </tr>
-<tr style="box-sizing: border-box;margin: 0;padding: 0;">
-                <th style="box-sizing: border-box;margin: 0;padding: 0;">5</th>
-                <td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">×1.25</td>
+<tr>
+                <th>5</th>
+                <td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>×1.25</td>
             </tr>
-<tr style="box-sizing: border-box;margin: 0;padding: 0;">
-                <th style="box-sizing: border-box;margin: 0;padding: 0;">6</th>
-                <td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
-<td style="box-sizing: border-box;margin: 0;padding: 0;">—</td>
+<tr>
+                <th>6</th>
+                <td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
             </tr>
         </tbody>
     </table>

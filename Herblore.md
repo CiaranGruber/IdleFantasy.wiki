@@ -1,4 +1,4 @@
-# <img class="text" src="image_12.png" alt="" style="box-sizing: border-box;margin: 0;padding: 0;--navy: #1b2437;--navy-dark: #111927;--sidebar-bg: #1a2535;--sidebar-hover: rgba(255, 255, 255, 0.08);--gold: #e8a020;--gold-light: #f5b83a;--content-bg: #f8f8f6;--content-card: #ffffff;--text: #2a2a2a;--text-muted: #666;--link: #2563a8;--link-hover: #1a4a85;--sidebar-text: #b8cfe8;--sidebar-active: #ffffff;--border: #dde1e8;--table-head-bg: #2c3e50;--table-head-fg: #ffffff;--table-alt: #f0f4f8;--table-border: #d0d8e4;--h1-accent: #e8a020;--radius: 4px;--sidebar-width: 230px;--header-height: 56px;display: inline-block;height: 1.25em;vertical-align: text-bottom;"> Herblore
+# <img src='image_12.png' alt='' class='text'> Herblore
 
 Brew potions from farming crops and dungeon reagents. Potions give flat combat stat boosts and can be selected before entering a dungeon or boss fight. Brewing a potion with any ash as catalyst (ash tier has no difference) can produce an enhanced potion with double the effects. 
 
@@ -21,4 +21,4 @@ Brew potions from farming crops and dungeon reagents. Potions give flat combat s
 | Super Magic Potion | 88 | 1× [Starfruit](Farming#starfruit), 1× Dragon Scale | Magic +10 | 210.0 |
 | Overload Potion | 96 | 1× [Void Lotus](Farming#void_lotus), 1× Demon Horn | Attack +10, Strength +10, Defense +10, Ranged +10, Magic +10 | 350.0 |
 
-&gt; Herblore secondary ingredients (imp hide, rotten flesh, etc.) drop from dungeon enemies and are protected from Sell Junk.
+> Herblore secondary ingredients (imp hide, rotten flesh, etc.) drop from dungeon enemies and are protected from Sell Junk.

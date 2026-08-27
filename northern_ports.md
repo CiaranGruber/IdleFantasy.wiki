@@ -14,7 +14,7 @@ The XP you receive doing the Northern Ports trading route depends on your mercan
 | --- | --- | --- |
 | 60-70 | 18,000-27,000 | 22,500 |
 | 70-80 | 21,600-31,500 | 26,550 |
-| &gt;80 | 25,500-37,500 | 31,500 |
+| >80 | 25,500-37,500 | 31,500 |
 
 ## Coin returns
 
@@ -24,4 +24,4 @@ Like XP, the coins you receive depends on your mercantile level and are shown in
 | --- | --- | --- |
 | 60-70 | 57,000-237,000 | 147,000 |
 | 70-80 | 72,000-255,000 | 163,500 |
-| &gt;80 | 84,000-276,000 | 180,000 |
+| >80 | 84,000-276,000 | 180,000 |

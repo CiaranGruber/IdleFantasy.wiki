@@ -1,4 +1,4 @@
-# <img class="text" src="image_15.png" alt="" style="box-sizing: border-box;margin: 0;padding: 0;--navy: #1b2437;--navy-dark: #111927;--sidebar-bg: #1a2535;--sidebar-hover: rgba(255, 255, 255, 0.08);--gold: #e8a020;--gold-light: #f5b83a;--content-bg: #f8f8f6;--content-card: #ffffff;--text: #2a2a2a;--text-muted: #666;--link: #2563a8;--link-hover: #1a4a85;--sidebar-text: #b8cfe8;--sidebar-active: #ffffff;--border: #dde1e8;--table-head-bg: #2c3e50;--table-head-fg: #ffffff;--table-alt: #f0f4f8;--table-border: #d0d8e4;--h1-accent: #e8a020;--radius: 4px;--sidebar-width: 230px;--header-height: 56px;display: inline-block;height: 1.25em;vertical-align: text-bottom;"> Mercantile
+# <img src='image_15.png' alt='' class='text'> Mercantile
 
 The Mercantile skill allows you to buy unique items from the merchants guild shop only available to skilled merchants, as well as a buy discount and sell bonus on all items in the shop.
 
@@ -15,7 +15,7 @@ Dispatch a merchant caravan along a trade route. Each route costs coins upfront 
 | [Merchant's Quarter](merchants_quarter) | 80 | 500,000 | 750–1450 | 3,700–15,100 |
 | [Grand Exchange](grand_exchange) | 99 | 2,000,000 | 2000–2750 | 15,000–65,000 |
 
-&gt; Coin and XP returns shown are per-minute ranges across all level tiers for that route. See each individual route's page in order to see the specific ranges at which you receive certain coin/xp amounts
+> Coin and XP returns shown are per-minute ranges across all level tiers for that route. See each individual route's page in order to see the specific ranges at which you receive certain coin/xp amounts
 
 ## Shop bonuses
 
@@ -32,7 +32,7 @@ As your mercantile level increases, you'll receive decreased prices and can also
 
 Equipping a mercantile cape can improve these bonuses further although you can't achieve a buying discount beyond -50%.
 
-&gt; Items sell prices are capped to be at least 1 coin less than what you can buy them for (including discounts)
+> Items sell prices are capped to be at least 1 coin less than what you can buy them for (including discounts)
 
 ## Merchants Guild Shop
 

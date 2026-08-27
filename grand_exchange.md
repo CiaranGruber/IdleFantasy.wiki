@@ -12,7 +12,7 @@ The XP you receive doing the Grand Exchange trading route depends on your mercan
 
 | Mercantile Level | XP range | Average xp |
 | --- | --- | --- |
-| &gt;99 | 120,000-165,000 | 142,500 |
+| >99 | 120,000-165,000 | 142,500 |
 
 ## Coin returns
 
@@ -20,4 +20,4 @@ Like XP, the coins you receive depends on your mercantile level and are shown in
 
 | Mercantile Level | Coin range | Average coins |
 | --- | --- | --- |
-| &gt;99 | 900,000-3,900,000 | 2,400,000 |
+| >99 | 900,000-3,900,000 | 2,400,000 |
