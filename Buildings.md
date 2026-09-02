@@ -98,7 +98,7 @@ Enables effects from specific capes even when not equipped.
 
 ## Artisan's Workshop
 
-Allows you to present secondary crafting materials such as ashes during crafting.
+Allows you to preserve secondary crafting materials such as ashes during crafting.
 
 | Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |

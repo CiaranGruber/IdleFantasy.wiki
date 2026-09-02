@@ -29,6 +29,7 @@ Equip a hoe to increase your harvest yield. The bonus is applied on top of the b
 
 | Hoe | Level Required | Yield Bonus |
 | --- | --- | --- |
+| Bronze Hoe | 1 | +0% |
 | Heirloom Hoe | 1 | +350% |
 | Iron Hoe | 10 | +25% |
 | Steel Hoe | 20 | +50% |
@@ -37,6 +38,104 @@ Equip a hoe to increase your harvest yield. The bonus is applied on top of the b
 | Dwarven Hoe | 60 | +175% |
 | Runite Hoe | 65 | +125% |
 | Divine Hoe | 85 | +200% |
+
+### Hoe tier efficiency multiplier
+
+Depending on the difference in tier between the hoe used for harvesting, and the level required for harvesting crops, you can receive an additional mult to your standard tool efficiency. The effect of this is that when you're harvesting lower tier crops your tool has a much higher efficiency with all the bonuses that entails.
+
+For normal tools, their tier is determined by their minimum level required to equip. For the [Heirloom Hoe](Equipment#heirloom_hoe), its tier is defined by your current farming level. The heirloom's tool efficiency itself is calculated separately as described in [Heirlooms](Heirlooms#how-heirlooms-grow).
+
+For crops, the tier depends on the minimum required level for harvesting the relevant crops.
+
+The level ranges for each tier are shown below:
+
+| Tier | Level Range | Tools | crops |
+| --- | --- | --- | --- |
+| 1 | 1-14 | [Bronze Hoe](Equipment#bronze_hoe), [Iron Hoe](Equipment#iron_hoe) | Potato, Magic Bean, Onion, Cabbage |
+| 2 | 15-29 | [Steel Hoe](Equipment#steel_hoe) | Carrot, Tomato, Corn |
+| 3 | 30-54 | [Mithril Hoe](Equipment#mithril_hoe), [Adamantite Hoe](Equipment#adamantite_hoe) | Pumpkin, Watermelon, Strawberry, Magic Herb |
+| 4 | 55-69 | [Dwarven Hoe](Equipment#dwarven_hoe), [Runite Hoe](Equipment#runite_hoe) | Dragon Fruit, Golden Wheat |
+| 5 | 70-84 |  | Spirit Herb |
+| 6 | ≥85 | [Divine Hoe](Equipment#divine_hoe) | Celestial Bloom, Starfruit, Void Lotus |
+
+The exact multiplier you get applied to your tool efficiency depends on the tier difference as calculated using the formula: $`Tier\ difference = tool\ tier - crops\ tier`$. The tool efficiency is multiplied as per the table below (— indicates no mult applied)
+
+<table class="small">
+        <thead>
+            <tr>
+                <th colspan="2"></th>
+                <th colspan="6" style="text-align: center">Tool tier</th>
+            </tr>
+            <tr>
+                <th colspan="2"></th>
+                <th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th rowspan="6" style="vertical-align: middle">
+                        <span style="writing-mode: vertical-lr; transform: rotate(180deg)">crops Tier</span>
+                    </th>
+<th>1</th>
+                <td>—</td>
+<td>×1.25</td>
+<td>×1.5</td>
+<td>×1.75</td>
+<td>×2.0</td>
+<td>×2.25</td>
+            </tr>
+<tr>
+                <th>2</th>
+                <td>—</td>
+<td>—</td>
+<td>×1.25</td>
+<td>×1.5</td>
+<td>×1.75</td>
+<td>×2.0</td>
+            </tr>
+<tr>
+                <th>3</th>
+                <td>—</td>
+<td>—</td>
+<td>—</td>
+<td>×1.25</td>
+<td>×1.5</td>
+<td>×1.75</td>
+            </tr>
+<tr>
+                <th>4</th>
+                <td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>×1.25</td>
+<td>×1.5</td>
+            </tr>
+<tr>
+                <th>5</th>
+                <td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>×1.25</td>
+            </tr>
+<tr>
+                <th>6</th>
+                <td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+            </tr>
+        </tbody>
+    </table>
 
 ## Ashes
 

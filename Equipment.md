@@ -95,7 +95,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Yew Longbow | 0 | 0 | 0 | — | Ranged 50 |
 | Yew Shortbow | 0 | 0 | 0 | — | Ranged 40 |
 
-## Helmets
+## Head
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
@@ -118,7 +118,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Steel Med Helmet | 0 | 0 | 11 | — | Defense 20 |
 | Tower Helm | 0 | 8 | 82 | — | Defense 60 |
 
-## Chestplates
+## Body
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
@@ -179,7 +179,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Steel Boots | 0 | 0 | 14 | — | Defense 20 |
 | Tower Boots | 0 | 0 | 58 | — | Defense 70 |
 
-## Capes
+## Cape
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
@@ -230,7 +230,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Woodcutting Cape | 0 | 0 | 5 | — | — |
 | Woodcutting Guild Cape | 0 | 0 | 5 | — | — |
 
-## Rings
+## Ring
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
@@ -264,7 +264,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Tower Ring | 6 | 6 | 0 | — | Attack 30 |
 | Wraithbone Ring | 8 | 8 | 8 | — | Defense 40 |
 
-## Necklaces
+## Necklace
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
@@ -294,7 +294,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Tower Amulet | 15 | 15 | 10 | — | Attack 50 |
 | Trickster's Amulet | 5 | 0 | 5 | — | — |
 
-## Shields
+## Shield
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
@@ -315,7 +315,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Steel Square Shield | 0 | 0 | 19 | — | Defense 20 |
 | Tower Shield | 0 | 0 | 80 | — | Defense 50 |
 
-## Pickaxes
+## Pickaxe
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
@@ -331,7 +331,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Runite Pickaxe | 0 | 0 | 0 | 2.25 | Mining 85 |
 | Steel Pickaxe | 0 | 0 | 0 | 1.5 | Mining 30 |
 
-## Axes
+## Axe
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
@@ -347,11 +347,11 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Sanctum Axe | 0 | 0 | 0 | 3.25 | Woodcutting 70 |
 | Steel Axe | 0 | 0 | 0 | 1.5 | Woodcutting 30 |
 
-## Fishing Rods
+## Fishing Rod
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
-| Abyssal Rod | 0 | 0 | 0 | 3.25 | Fishing 70 |
+| Abyssal Fishing Rod | 0 | 0 | 0 | 3.25 | Fishing 70 |
 | Adamantite Fishing Rod | 0 | 0 | 0 | 2.0 | Fishing 60 |
 | Blessed Fishing Rod | 0 | 0 | 0 | 2.5 | Fishing 40 |
 | Bronze Fishing Rod | 0 | 0 | 0 | 1.0 | Fishing 1 |
@@ -363,12 +363,12 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Runite Fishing Rod | 0 | 0 | 0 | 2.25 | Fishing 75 |
 | Steel Fishing Rod | 0 | 0 | 0 | 1.5 | Fishing 30 |
 
-## Hoes
+## Hoe
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Hoe | 0 | 0 | 0 | 2.0 | Farming 50 |
-| Bronze Hoe | 0 | 0 | 0 | — | — |
+| Bronze Hoe | 0 | 0 | 0 | 1.0 | — |
 | Divine Hoe | 0 | 0 | 0 | 3.0 | Farming 85 |
 | Dwarven Hoe | 0 | 0 | 0 | 2.75 | Farming 60 |
 | Heirloom Hoe | 0 | 0 | 0 | 4.5 | — |
@@ -377,7 +377,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Runite Hoe | 0 | 0 | 0 | 2.25 | Farming 65 |
 | Steel Hoe | 0 | 0 | 0 | 1.5 | Farming 20 |
 
-## Hammers
+## Hammer
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
@@ -391,7 +391,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Runite Hammer | 0 | 0 | 0 | 2.25 | Smithing 85 |
 | Steel Hammer | 0 | 0 | 0 | 1.5 | Smithing 30 |
 
-## Tinderboxes
+## Tinderbox
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
@@ -405,7 +405,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Runite Tinderbox | 0 | 0 | 0 | 2.25 | Firemaking 85 |
 | Steel Tinderbox | 0 | 0 | 0 | 1.5 | Firemaking 30 |
 
-## Grappling Hooks
+## Grappling Hook
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
@@ -421,7 +421,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Shadow Grappling Hook | 0 | 0 | 0 | 2.5 | Agility 40 |
 | Steel Grappling Hook | 0 | 0 | 0 | 1.5 | Agility 30 |
 
-## Frying Pans
+## Frying Pan
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
@@ -435,7 +435,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Runite Frying Pan | 0 | 0 | 0 | 2.25 | Cooking 85 |
 | Steel Frying Pan | 0 | 0 | 0 | 1.5 | Cooking 30 |
 
-## Lockpicks
+## Lockpick
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |

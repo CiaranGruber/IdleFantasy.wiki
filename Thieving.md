@@ -32,3 +32,101 @@ Equip a lockpick to raise your pickpocket success chance. Its efficiency multipl
 | Shadow Lockpick | 70 | 3.00× |
 | Runite Lockpick | 85 | 2.25× |
 | Divine Lockpick | 85 | 3.50× |
+
+### Lockpick tier efficiency multiplier
+
+Depending on the difference in tier between the lockpick used for pickpocketing, and the level required for pickpocketing npcs, you can receive an additional mult to your standard tool efficiency. The effect of this is that when you're pickpocketing lower tier npcs your tool has a much higher efficiency with all the bonuses that entails.
+
+For normal tools, their tier is determined by their minimum level required to equip. For the [Heirloom Lockpick](Equipment#heirloom_lockpick), its tier is defined by your current thieving level. The heirloom's tool efficiency itself is calculated separately as described in [Heirlooms](Heirlooms#how-heirlooms-grow).
+
+For npcs, the tier depends on the minimum required level for pickpocketing the relevant npcs.
+
+The level ranges for each tier are shown below:
+
+| Tier | Level Range | Tools | NPCs |
+| --- | --- | --- | --- |
+| 1 | 1-14 | [Bronze Lockpick](Equipment#bronze_lockpick) | Peasant |
+| 2 | 15-29 | [Iron Lockpick](Equipment#iron_lockpick) | Merchant |
+| 3 | 30-54 | [Steel Lockpick](Equipment#steel_lockpick), [Rogue's Lockpick](Equipment#rogues_lockpick) | Guardsman, Artisan |
+| 4 | 55-69 | [Mithril Lockpick](Equipment#mithril_lockpick), [Dwarven Lockpick](Equipment#dwarven_lockpick) | Noble |
+| 5 | 70-84 | [Adamantite Lockpick](Equipment#adamantite_lockpick), [Shadow Lockpick](Equipment#shadow_lockpick) | City Guard, Royal Guard, Knight |
+| 6 | ≥85 | [Runite Lockpick](Equipment#runite_lockpick), [Divine Lockpick](Equipment#divine_lockpick) | Bishop, High Priest |
+
+The exact multiplier you get applied to your tool efficiency depends on the tier difference as calculated using the formula: $`Tier\ difference = tool\ tier - npcs\ tier`$. The tool efficiency is multiplied as per the table below (— indicates no mult applied)
+
+<table class="small">
+        <thead>
+            <tr>
+                <th colspan="2"></th>
+                <th colspan="6" style="text-align: center">Tool tier</th>
+            </tr>
+            <tr>
+                <th colspan="2"></th>
+                <th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th rowspan="6" style="vertical-align: middle">
+                        <span style="writing-mode: vertical-lr; transform: rotate(180deg)">NPCs Tier</span>
+                    </th>
+<th>1</th>
+                <td>—</td>
+<td>×1.25</td>
+<td>×1.5</td>
+<td>×1.75</td>
+<td>×2.0</td>
+<td>×2.25</td>
+            </tr>
+<tr>
+                <th>2</th>
+                <td>—</td>
+<td>—</td>
+<td>×1.25</td>
+<td>×1.5</td>
+<td>×1.75</td>
+<td>×2.0</td>
+            </tr>
+<tr>
+                <th>3</th>
+                <td>—</td>
+<td>—</td>
+<td>—</td>
+<td>×1.25</td>
+<td>×1.5</td>
+<td>×1.75</td>
+            </tr>
+<tr>
+                <th>4</th>
+                <td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>×1.25</td>
+<td>×1.5</td>
+            </tr>
+<tr>
+                <th>5</th>
+                <td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>×1.25</td>
+            </tr>
+<tr>
+                <th>6</th>
+                <td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+            </tr>
+        </tbody>
+    </table>

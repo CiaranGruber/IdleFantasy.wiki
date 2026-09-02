@@ -7,6 +7,7 @@
 
 ## Skills
 - [Skills](Skills)
+- [Quest Icons](QuestIcons)
 
 ### Gathering
 - [Mining](Mining)
@@ -59,3 +60,7 @@
 - [Quests](Quests)
 - [Titles](Titles)
 - [Seasonal Events](SeasonalEvents)
+
+## Guides
+- [How to add strategy guides to the wiki](how_to_make_guides)
+- [The Infinite Tower](guide_the_infinite_tower)

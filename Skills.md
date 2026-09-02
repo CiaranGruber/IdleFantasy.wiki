@@ -4,31 +4,35 @@ Idle Fantasy has 23 skills split across four categories: gathering, crafting, su
 
 | Skill | Category | Description |
 | --- | --- | --- |
-| <img src='image_1.png' alt='' class='text'> [Mining](Mining) | gathering | Extract ores and gems from the earth. |
-| <img src='image_2.png' alt='' class='text'> [Fishing](Fishing) | gathering | Catch fish and aquatic creatures. |
-| <img src='image_3.png' alt='' class='text'> [Woodcutting](Woodcutting) | gathering | Chop trees for logs. |
-| <img src='image_4.png' alt='' class='text'> [Farming](Farming) | gathering | Plant seeds and harvest crops. |
-| <img src='image_10.png' alt='' class='text'> [Firemaking](Firemaking) | crafting | Burn logs for XP. Produces ashes for Prayer. |
-| <img src='image_16.png' alt='' class='text'> [Agility](Agility) | support | Reduces session time across all skills (60→40 min at level 99). |
-| <img src='image_5.png' alt='' class='text'> [Thieving](Thieving) | gathering | Pickpocket NPCs in the Town for coins and loot. |
-| <img src='image_15.png' alt='' class='text'> [Mercantile](Mercantile) | support | Send trade caravans and explore skilling expeditions for lore and dungeon unlocks. |
-| <img src='image_6.png' alt='' class='text'> [Smithing](Smithing) | crafting | Smelt ores into bars and forge equipment. |
-| <img src='image_7.png' alt='' class='text'> [Cooking](Cooking) | crafting | Cook raw food to restore HP in combat. |
-| <img src='image_8.png' alt='' class='text'> [Fletching](Fletching) | crafting | Craft bows and arrows. |
-| <img src='image_9.png' alt='' class='text'> [Crafting](Crafting) | crafting | Make jewellery and other items. |
-| <img src='image_11.png' alt='' class='text'> [Runecrafting](Runecrafting) | crafting | Craft runes from rune essence. |
-| <img src='image_12.png' alt='' class='text'> [Herblore](Herblore) | crafting | Brew potions for combat stat boosts. |
-| <img src='image_13.png' alt='' class='text'> [Construction](Construction) | crafting | Build furniture used to upgrade town buildings (Inn, Guild Hall, Church). |
-| <img src='image_18.png' alt='' class='text'> Attack | combat | Increases melee accuracy. |
-| <img src='image_19.png' alt='' class='text'> Strength | combat | Increases max melee damage. |
-| <img src='image_20.png' alt='' class='text'> Defense | combat | Reduces damage taken. |
-| <img src='image_21.png' alt='' class='text'> Ranged | combat | Attack from a distance with a bow. |
-| <img src='image_22.png' alt='' class='text'> Magic | combat | Cast spells using runes. |
-| <img src='image_23.png' alt='' class='text'> Hitpoints | combat | Total health. Increases with combat. |
-| <img src='image_14.png' alt='' class='text'> [Prayer](Prayer) | support | Bury bones to unlock combat prayers. |
-| <img src='image_17.png' alt='' class='text'> [Slayer](Slayer) | combat | Receive tasks from the Slayer Master to kill specific enemies for bonus XP and points. |
+| <img src='image_1.png' alt='' class='text'> [Mining](Mining) | Gathering | Extract valuable ores and gems from the earth. |
+| <img src='image_2.png' alt='' class='text'> [Fishing](Fishing) | Gathering | Catch fish and aquatic treasures from the waters. |
+| <img src='image_3.png' alt='' class='text'> [Woodcutting](Woodcutting) | Gathering | Chop trees and gather various types of wood. |
+| <img src='image_4.png' alt='' class='text'> [Farming](Farming) | Gathering | Plant and harvest crops from your farming patches. |
+| <img src='image_10.png' alt='' class='text'> [Firemaking](Firemaking) | Crafting | Burn logs from your inventory to gain Firemaking XP. Each log burned also produces ashes, which can be scattered in the Prayer skill for bonus Prayer XP. |
+| <img src='image_16.png' alt='' class='text'> [Agility](Agility) | Support | Train Agility to reduce session times across all skills. Level 99 cuts 20 minutes off the hour (60 min → 40 min), with a smooth linear reduction as you level up. |
+| <img src='image_5.png' alt='' class='text'> [Thieving](Thieving) | Gathering | Pickpocket NPCs each session. Success chance depends on your level vs the target. Failed attempts stun you for a frame. Higher tiers drop rare items and large coin purses. |
+| <img src='image_15.png' alt='' class='text'> [Mercantile](Mercantile) | Support | Dispatch trade caravans along routes for coins and XP. Higher levels improve shop buy and sell prices and unlock exclusive Merchants Guild goods. |
+| <img src='image_6.png' alt='' class='text'> [Smithing](Smithing) | Crafting | Smelt ores into bars and forge powerful metal equipment. |
+| <img src='image_7.png' alt='' class='text'> [Cooking](Cooking) | Crafting | Cook raw ingredients into food that restores HP in combat. |
+| <img src='image_8.png' alt='' class='text'> [Fletching](Fletching) | Crafting | Craft bows and arrows from logs and metal components. |
+| <img src='image_9.png' alt='' class='text'> [Crafting](Crafting) | Crafting | Create jewellery and other crafted items from precious materials. |
+| <img src='image_11.png' alt='' class='text'> [Runecrafting](Runecrafting) | Crafting | Craft magical runes from rune essence for use in spellcasting. |
+| <img src='image_12.png' alt='' class='text'> [Herblore](Herblore) | Crafting | Brew potions from farming herbs and dungeon reagents to boost your combat stats. |
+| <img src='image_13.png' alt='' class='text'> [Construction](Construction) | Crafting | Build furniture using planks and nails to gain XP. Higher Construction levels let you upgrade the town's buildings for permanent bonuses. |
+| <img src='image_26.png' alt='' class='text'> Attack | Combat | Improves your melee accuracy, increasing your chance to hit. |
+| <img src='image_27.png' alt='' class='text'> Strength | Combat | Increases your maximum melee damage per hit. |
+| <img src='image_28.png' alt='' class='text'> Defense | Combat | Reduces the damage you take from enemy attacks. |
+| <img src='image_29.png' alt='' class='text'> Ranged | Combat | Attack enemies from a safe distance using a bow and arrows. |
+| <img src='image_30.png' alt='' class='text'> Magic | Combat | Cast powerful spells using runes. Higher levels unlock stronger spells. |
+| <img src='image_31.png' alt='' class='text'> Hitpoints | Combat | Your total health. Higher levels let you survive longer in combat. |
+| <img src='image_14.png' alt='' class='text'> [Prayer](Prayer) | Support | Bury bones dropped from combat to earn Prayer XP. Higher levels unlock stronger Church blessings. |
+| <img src='image_17.png' alt='' class='text'> [Slayer](Slayer) | Combat | Receive tasks from the Slayer Master in Town. |
 
 All skills cap at **level 99**.
+
+## Quest Indicators
+
+Quest indicators appear as small superscripted icons next to skill names showing active quest progress. See [Quest Categories](QuestCategories.md) for documentation of the quest category icons.
 
 ## Prestige
 
@@ -46,7 +50,7 @@ Prestige stars earned before v1.14.0 were converted in a one-time migration wort
 
 ### Racial upgrades
 
-Some upgrades are exclusive to one race (or in rare cases two) and can never be bought by anyone else. In-game they show up with a red lock and a hidden effect; the tables below spoil what each race gets, so stop reading if you would rather discover them.
+Some upgrades can exclusively be unlocked by one race (or in rare cases two) and can't be bought by any other race. Once bought, unless you reset prestige points, these traits will remain even after changing race.
 
 #### Human
 

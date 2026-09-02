@@ -26,13 +26,13 @@ Drops scale with your skill level within the expedition.
 
 | Level | Possible Drops |
 | --- | --- |
-| Level 1+ | 80% [Raw Shrimp](Fishing#raw_shrimp), 20% [Seaweed](Fishing#seaweed) |
-| Level 5+ | 60% [Raw Shrimp](Fishing#raw_shrimp), 30% [Raw Sardine](Fishing#raw_sardine), 10% [Seaweed](Fishing#seaweed) |
-| Level 10+ | 40% [Raw Shrimp](Fishing#raw_shrimp), 35% [Raw Sardine](Fishing#raw_sardine), 20% [Raw Herring](Fishing#raw_herring), 5% [Seaweed](Fishing#seaweed) |
-| Level 15+ | 35% [Raw Sardine](Fishing#raw_sardine), 35% [Raw Herring](Fishing#raw_herring), 20% [Raw Mackerel](Fishing#raw_mackerel), 10% [Oyster](Fishing#oyster) |
-| Level 20+ | 30% [Raw Herring](Fishing#raw_herring), 30% [Raw Mackerel](Fishing#raw_mackerel), 25% [Raw Trout](Fishing#raw_trout), 15% [Oyster](Fishing#oyster) |
-| Level 30+ | 25% [Raw Mackerel](Fishing#raw_mackerel), 35% [Raw Trout](Fishing#raw_trout), 25% [Raw Salmon](Fishing#raw_salmon), 10% [Oyster](Fishing#oyster), 5% [Pearl](Fishing#pearl) |
-| Level 40+ | 25% [Raw Trout](Fishing#raw_trout), 35% [Raw Salmon](Fishing#raw_salmon), 25% [Raw Tuna](Fishing#raw_tuna), 10% [Pearl](Fishing#pearl), 5% [Raw Lobster](Fishing#raw_lobster) |
+| Level 1+ | 80% [Raw Shrimp](Fishing#raw_shrimp), 20% Seaweed |
+| Level 5+ | 60% [Raw Shrimp](Fishing#raw_shrimp), 30% [Raw Sardine](Fishing#raw_sardine), 10% Seaweed |
+| Level 10+ | 40% [Raw Shrimp](Fishing#raw_shrimp), 35% [Raw Sardine](Fishing#raw_sardine), 20% [Raw Herring](Fishing#raw_herring), 5% Seaweed |
+| Level 15+ | 35% [Raw Sardine](Fishing#raw_sardine), 35% [Raw Herring](Fishing#raw_herring), 20% [Raw Mackerel](Fishing#raw_mackerel), 10% Oyster |
+| Level 20+ | 30% [Raw Herring](Fishing#raw_herring), 30% [Raw Mackerel](Fishing#raw_mackerel), 25% [Raw Trout](Fishing#raw_trout), 15% Oyster |
+| Level 30+ | 25% [Raw Mackerel](Fishing#raw_mackerel), 35% [Raw Trout](Fishing#raw_trout), 25% [Raw Salmon](Fishing#raw_salmon), 10% Oyster, 5% Pearl |
+| Level 40+ | 25% [Raw Trout](Fishing#raw_trout), 35% [Raw Salmon](Fishing#raw_salmon), 25% [Raw Tuna](Fishing#raw_tuna), 10% Pearl, 5% [Raw Lobster](Fishing#raw_lobster) |
 
 ## Lore Notes
 

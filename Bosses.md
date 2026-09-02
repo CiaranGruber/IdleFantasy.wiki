@@ -10,14 +10,14 @@ More information about specific bosses can be found on their particular pages
 
 |  | Boss | Combat Level | Description |
 | --- | --- | --- | --- |
-| <img src='image_24.png' alt='King Black Dragon' width='48'> | [King Black Dragon](king_black_dragon) | 50 | The legendary three-headed dragon, feared across the realm. |
-| <img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='48'> | [Sol Invictus, the Sundered Flame](sol_invictus) | 65 | A shard of the sun itself, torn loose from the Sunspire ruin. Only the boldest warriors dare approach. |
-| <img src='image_26.png' alt='Demon Lord' width='48'> | [Demon Lord](demon_lord) | 70 | An ancient demon from the abyss, master of dark magic. |
-| <img src='image_27.png' alt='The Hollow King' width='48'> | [The Hollow King](the_hollow_king) | 70 | The headless sovereign of the Gloomharvest, riding out from the Blightwood to reap what the living have sown. |
-| <img src='image_28.png' alt='Kraken' width='48'> | [Kraken](kraken) | 90 | The terror of the deep seas, a colossal sea monster. |
-| <img src='image_29.png' alt='Gothic Ember' width='48'> | [Gothic Ember](balrog) | 100 | An ancient demon of flame and shadow, awakened from its slumber deep beneath the earth. |
-| <img src='image_30.png' alt='The Vault Guardian' width='48'> | [The Vault Guardian](the_vault_guardian) | 100 | A colossus of living gold, woken by the lighting of the Eternal Flame. Only patrons of the Grand Monument may face it. |
-| <img src='image_31.png' alt='The Void Sovereign' width='48'> | [The Void Sovereign](void_sovereign) | 110 | The primordial entity behind the void rifts. Ancient beyond reckoning, it regards mortal challengers with contempt. |
+| <img src='image_18.png' alt='King Black Dragon' width='48'> | [King Black Dragon](king_black_dragon) | 50 | The legendary three-headed dragon, feared across the realm. |
+| <img src='image_23.png' alt='Sol Invictus, the Sundered Flame' width='48'> | [Sol Invictus, the Sundered Flame](sol_invictus) | 65 | A shard of the sun itself, torn loose from the Sunspire ruin. Only the boldest warriors dare approach. |
+| <img src='image_19.png' alt='Demon Lord' width='48'> | [Demon Lord](demon_lord) | 70 | An ancient demon from the abyss, master of dark magic. |
+| <img src='image_24.png' alt='The Hollow King' width='48'> | [The Hollow King](the_hollow_king) | 70 | The headless sovereign of the Gloomharvest, riding out from the Blightwood to reap what the living have sown. |
+| <img src='image_20.png' alt='Kraken' width='48'> | [Kraken](kraken) | 90 | The terror of the deep seas, a colossal sea monster. |
+| <img src='image_21.png' alt='Gothic Ember' width='48'> | [Gothic Ember](balrog) | 100 | An ancient demon of flame and shadow, awakened from its slumber deep beneath the earth. |
+| <img src='image_25.png' alt='The Vault Guardian' width='48'> | [The Vault Guardian](the_vault_guardian) | 100 | A colossus of living gold, woken by the lighting of the Eternal Flame. Only patrons of the Grand Monument may face it. |
+| <img src='image_22.png' alt='The Void Sovereign' width='48'> | [The Void Sovereign](void_sovereign) | 110 | The primordial entity behind the void rifts. Ancient beyond reckoning, it regards mortal challengers with contempt. |
 
 ## Raid Bosses
 
@@ -38,18 +38,18 @@ Raid bosses are a tier above: they cannot be beaten alone, even in the best gear
     <tbody>
         <tr>
             <th><a href="Dungeons">Dungeons</a></th>
-            <td><a href="farm">Farm</a>, <a href="imp_cavern">Imp Cavern</a>, <a href="goblin_cave">Goblin Cave</a>, <a href="spider_den">Spider Den</a>, <a href="bandit_camp">Bandit Camp</a>, <a href="undead_crypt">Undead Crypt</a>, <a href="shadow_den">Shadow Den</a>, <a href="fortress_ruins">Fortress Ruins</a>, <a href="ancient_forest_ruins">Ancient Forest Ruins</a>, <a href="collapsed_mine">Collapsed Mine</a>, <a href="drowned_temple">Drowned Temple</a>, <a href="orc_stronghold">Orc Stronghold</a>, <a href="rogue_sanctum">Rogue Sanctum</a>, <a href="volcanic_depths">Volcanic Depths</a>, <a href="dragon_lair">Dragon's Lair</a>, <a href="sunspire">The Sunspire</a>, <a href="hollowfen">The Hollowfen</a>, <a href="infernal_stronghold">Infernal Stronghold</a>, <a href="abyssal_ruins">Abyssal Ruins</a>, <a href="ancient_forge">Ancient Forge</a>, <a href="arcane_ruins">Arcane Ruins</a>, <a href="cloud_kingdom">Cloud Kingdom</a>, <a href="corrupted_sanctum">Corrupted Sanctum</a>, <a href="guild_of_shadows">Guild of Shadows</a>, <a href="blightwood">The Blightwood</a>, <a href="ancient_temple">Ancient Temple</a>, <a href="void_rift">Void Rift</a>, <a href="frozen_citadel">Frozen Citadel</a>, <a href="abyssal_throne">Abyssal Throne</a></td>
+            <td><a href="imp_cavern">Imp Cavern</a>, <a href="farm">Farm</a>, <a href="goblin_cave">Goblin Cave</a>, <a href="spider_den">Spider Den</a>, <a href="bandit_camp">Bandit Camp</a>, <a href="undead_crypt">Undead Crypt</a>, <a href="shadow_den">Shadow Den</a>, <a href="fortress_ruins">Fortress Ruins</a>, <a href="ancient_forest_ruins">Ancient Forest Ruins</a>, <a href="collapsed_mine">Collapsed Mine</a>, <a href="drowned_temple">Drowned Temple</a>, <a href="orc_stronghold">Orc Stronghold</a>, <a href="rogue_sanctum">Rogue Sanctum</a>, <a href="volcanic_depths">Volcanic Depths</a>, <a href="dragon_lair">Dragon's Lair</a>, <a href="sunspire">The Sunspire</a>, <a href="hollowfen">The Hollowfen</a>, <a href="infernal_stronghold">Infernal Stronghold</a>, <a href="ancient_forge">Ancient Forge</a>, <a href="abyssal_ruins">Abyssal Ruins</a>, <a href="arcane_ruins">Arcane Ruins</a>, <a href="cloud_kingdom">Cloud Kingdom</a>, <a href="corrupted_sanctum">Corrupted Sanctum</a>, <a href="guild_of_shadows">Guild of Shadows</a>, <a href="blightwood">The Blightwood</a>, <a href="ancient_temple">Ancient Temple</a>, <a href="void_rift">Void Rift</a>, <a href="frozen_citadel">Frozen Citadel</a>, <a href="abyssal_throne">Abyssal Throne</a></td>
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
-<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
-<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
-<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
-<div class="footer-image-link"><img src='image_28.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
-<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
-<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
+            <td><div class="footer-image-link"><img src='image_18.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_23.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_19.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_24.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_20.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_21.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_22.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
 <div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
 <div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
 <div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>
