@@ -6,27 +6,27 @@ More information about specific dungeons can be found on their particular pages.
 
 | Dungeon | Recommended Level | Description |
 | --- | --- | --- |
-| [Imp Cavern](imp_cavern) | 1 | A shallow cave filled with mischievous imps. Perfect for absolute beginners! |
 | [Farm](farm) | 1 | A peaceful farm with livestock. Great for beginners looking to gather food! |
+| [Imp Cavern](imp_cavern) | 1 | A shallow cave filled with mischievous imps. Perfect for absolute beginners! |
 | [Goblin Cave](goblin_cave) | 3 | A dark cave infested with goblins and giant rats. A good place for new adventurers to train. |
 | [Spider Den](spider_den) | 6 | A web-filled cavern crawling with venomous spiders. Bring antivenom! |
 | [Bandit Camp](bandit_camp) | 8 | A hideout of thieves and rogues in the wilderness. Watch your coin purse! |
 | [Undead Crypt](undead_crypt) | 12 | An ancient burial ground where the dead refuse to rest. Beware the dark magic! |
 | [Shadow Den](shadow_den) | 15 | A network of underground chambers used by the region's thieves guild. Rogues, assassins, and shadow creatures lurk in every corner. |
 | [Fortress Ruins](fortress_ruins) | 18 | The crumbling remains of an ancient castle, now guarded by knights and soldiers. |
-| [Ancient Forest Ruins](ancient_forest_ruins) | 20 | Stone ruins swallowed by the primeval forest, now haunted by feral creatures and vengeful spirits of druids. |
 | [Collapsed Mine](collapsed_mine) | 20 | A vast cavern beneath the copper mines. Cave trolls and rock golems haunt the rubble, and giant spiders spin webs across the collapsed shafts. |
 | [Drowned Temple](drowned_temple) | 20 | A sunken temple beneath the sea grotto, its halls filled with water and sea creatures that have made it their home. |
+| [Ancient Forest Ruins](ancient_forest_ruins) | 20 | Stone ruins swallowed by the primeval forest, now haunted by feral creatures and vengeful spirits of druids. |
 | [Orc Stronghold](orc_stronghold) | 22 | A fortified orc settlement deep in the mountains. Only the brave dare enter. |
 | [Rogue Sanctum](rogue_sanctum) | 25 | The guild's inner refuge, accessible only to proven members. |
 | [Volcanic Depths](volcanic_depths) | 28 | A scorching cavern inhabited by hellhounds and lesser demons. The heat is unbearable! |
-| [Dragon's Lair](dragon_lair) | 40 | The legendary home of green dragons. Only master warriors survive this challenge. |
 | [The Sunspire](sunspire) | 40 | A sun-tower ruin cracked open by the solstice, spilling heat spirits into the region. Part of the Sunspire Solstice event. |
+| [Dragon's Lair](dragon_lair) | 40 | The legendary home of green dragons. Only master warriors survive this challenge. |
 | [The Hollowfen](hollowfen) | 45 | A mist-drowned marsh of sunken barrows where the harvest dead walk. Part of the Gloomharvest event. |
 | [Infernal Stronghold](infernal_stronghold) | 50 | A fortress of fire and brimstone, ruled by demons and hellhounds. The heat alone can kill the unprepared. |
+| [Arcane Ruins](arcane_ruins) | 55 | The functional underground chambers of a destroyed wizard's tower. Magical constructs and enchanted guardians still patrol its halls. |
 | [Ancient Forge](ancient_forge) | 55 | A vast dwarven forge that has burned for centuries without stopping. Fire elementals and forge guardians protect its secrets. |
 | [Abyssal Ruins](abyssal_ruins) | 55 | Ancient ruins that exist simultaneously above and below the mortal plane. Strange abyssal creatures phase in and out of reality. |
-| [Arcane Ruins](arcane_ruins) | 55 | The functional underground chambers of a destroyed wizard's tower. Magical constructs and enchanted guardians still patrol its halls. |
 | [Cloud Kingdom](cloud_kingdom) | 55 | A realm above the clouds, reached by climbing a legendary beanstalk. Giants roam vast floating islands, sky serpents drift between the cloudbanks, and storm imps crackle with restless energy. Few have seen it. Fewer still have returned to speak of it. |
 | [Corrupted Sanctum](corrupted_sanctum) | 55 | A shadow-drenched sanctum at the heart of the corrupted canopy. Dark priests and corrupted beasts guard an ancient evil. |
 | [Guild of Shadows](guild_of_shadows) | 58 | The innermost sanctum of the thieves' guild, guarded by its most elite enforcers. |
@@ -45,7 +45,7 @@ More information about specific dungeons can be found on their particular pages.
     <tbody>
         <tr>
             <th><a href="Dungeons">Dungeons</a></th>
-            <td><a href="imp_cavern">Imp Cavern</a>, <a href="farm">Farm</a>, <a href="goblin_cave">Goblin Cave</a>, <a href="spider_den">Spider Den</a>, <a href="bandit_camp">Bandit Camp</a>, <a href="undead_crypt">Undead Crypt</a>, <a href="shadow_den">Shadow Den</a>, <a href="fortress_ruins">Fortress Ruins</a>, <a href="ancient_forest_ruins">Ancient Forest Ruins</a>, <a href="collapsed_mine">Collapsed Mine</a>, <a href="drowned_temple">Drowned Temple</a>, <a href="orc_stronghold">Orc Stronghold</a>, <a href="rogue_sanctum">Rogue Sanctum</a>, <a href="volcanic_depths">Volcanic Depths</a>, <a href="dragon_lair">Dragon's Lair</a>, <a href="sunspire">The Sunspire</a>, <a href="hollowfen">The Hollowfen</a>, <a href="infernal_stronghold">Infernal Stronghold</a>, <a href="ancient_forge">Ancient Forge</a>, <a href="abyssal_ruins">Abyssal Ruins</a>, <a href="arcane_ruins">Arcane Ruins</a>, <a href="cloud_kingdom">Cloud Kingdom</a>, <a href="corrupted_sanctum">Corrupted Sanctum</a>, <a href="guild_of_shadows">Guild of Shadows</a>, <a href="blightwood">The Blightwood</a>, <a href="ancient_temple">Ancient Temple</a>, <a href="void_rift">Void Rift</a>, <a href="frozen_citadel">Frozen Citadel</a>, <a href="abyssal_throne">Abyssal Throne</a></td>
+            <td><a href="farm">Farm</a>, <a href="imp_cavern">Imp Cavern</a>, <a href="goblin_cave">Goblin Cave</a>, <a href="spider_den">Spider Den</a>, <a href="bandit_camp">Bandit Camp</a>, <a href="undead_crypt">Undead Crypt</a>, <a href="shadow_den">Shadow Den</a>, <a href="fortress_ruins">Fortress Ruins</a>, <a href="collapsed_mine">Collapsed Mine</a>, <a href="drowned_temple">Drowned Temple</a>, <a href="ancient_forest_ruins">Ancient Forest Ruins</a>, <a href="orc_stronghold">Orc Stronghold</a>, <a href="rogue_sanctum">Rogue Sanctum</a>, <a href="volcanic_depths">Volcanic Depths</a>, <a href="sunspire">The Sunspire</a>, <a href="dragon_lair">Dragon's Lair</a>, <a href="hollowfen">The Hollowfen</a>, <a href="infernal_stronghold">Infernal Stronghold</a>, <a href="arcane_ruins">Arcane Ruins</a>, <a href="ancient_forge">Ancient Forge</a>, <a href="abyssal_ruins">Abyssal Ruins</a>, <a href="cloud_kingdom">Cloud Kingdom</a>, <a href="corrupted_sanctum">Corrupted Sanctum</a>, <a href="guild_of_shadows">Guild of Shadows</a>, <a href="blightwood">The Blightwood</a>, <a href="ancient_temple">Ancient Temple</a>, <a href="void_rift">Void Rift</a>, <a href="frozen_citadel">Frozen Citadel</a>, <a href="abyssal_throne">Abyssal Throne</a></td>
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>

@@ -21,7 +21,7 @@ If you find examples much easier to work with, there are pull request guides ava
     - [3. Usage](#3-usage)
 - [Wiki code structure](#wiki-code-structure)
 - [Contributing process](#contributing-process)
-    - [Pull request guides](#pull-request-guides)
+    - [Pull request guides/examples](#pull-request-guidesexamples)
 - [Additional topics](#additional-topics)
 
 ## How the wiki works
@@ -128,11 +128,12 @@ If you want to make a number of new pages or significant changes (especially dyn
 
 Additionally, you might notice a number of #Todo items in the wiki code. These are also great places to look for things that need doing that we maybe just haven't got around to sorting out yet.
 
-### Pull request guides
+### Pull request guides/examples
 
-The guides below will show you an example of editing the wiki which you might find helpful to wrap your head around how things work:
+The guides and examples below will show you an example of editing the wiki which you might find helpful to wrap your head around how things work:
 
-- [Guide: Fixing an out-of-date wiki page](https://github.com/tristinbaker/IdleFantasy/pull/1353) - In this detailed guide, I go over editing a couple pages in the wiki. This is probably the most common level of detail you'll need to edit a page.
+- [Guide: Fixing an out-of-date wiki page](https://github.com/tristinbaker/IdleFantasy/pull/1353) - In this detailed guide, we go over editing a couple pages in the wiki. This is probably the most common level of detail you'll need to edit a page.
+- [PR: Adding the quest icons page to the wiki](https://github.com/tristinbaker/IdleFantasy/pull/1669) - This pull request shows an example of adding a simple static page to the wiki
 
 ## Additional topics
 

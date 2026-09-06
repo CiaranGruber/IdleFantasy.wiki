@@ -38,6 +38,7 @@ Heirlooms are rare drops from raid bosses. Each boss rolls its heirloom drops on
 | Heirloom Greathammer | Strength | [The World Ender](the_world_ender) | 1 in 100 | A colossal warhammer of forgotten make. Each blow it lands adds to its legend. |
 | Heirloom Longbow | Ranged | [The World Ender](the_world_ender) | 1 in 100 | A bow strung and restrung across generations of archers. Every arrow teaches it something. |
 | Heirloom Staff | Magic | [The World Ender](the_world_ender) | 1 in 100 | A staff steeped in the castings of every mage who ever bore it. Its power still deepens. |
+| Midas Band | Hitpoints | [The Vault Guardian](the_vault_guardian) | 1 in 1,000 | A sliver of the Vault Guardian's living gold. It drinks in a little of every battle its wearer survives. |
 
 ## Tool heirlooms
 
@@ -65,5 +66,6 @@ Combat heirloom weapons mirror XP from the skill matching their combat style, an
 | Heirloom Greathammer | Strength | 12 Atk, 16 Str | 180 Atk, 195 Str |
 | Heirloom Longbow | Ranged | 9 Ranged Atk, 7 Ranged Str | 150 Ranged Atk, 120 Ranged Str |
 | Heirloom Staff | Magic | 12 Magic Atk, 4 Magic Dmg | 132 Magic Atk, 38 Magic Dmg |
+| Midas Band |  | 6 Atk, 7 Str, 5 Def, 7 Ranged Atk, 2 Ranged Str, 7 Magic Atk, 2 Magic Dmg | 20 Atk, 22 Str, 16 Def, 20 Ranged Atk, 8 Ranged Str, 20 Magic Atk, 8 Magic Dmg |
 
 *Note: the [Equipment](Equipment) page lists heirlooms at their full potential (item level 99 with the skill gate fully open).*

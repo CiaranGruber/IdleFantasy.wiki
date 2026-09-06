@@ -242,6 +242,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Gold Ruby Ring | 8 | 4 | 3 | — | — |
 | Gold Sapphire Ring | 2 | 0 | 3 | — | — |
 | Kraken Tentacle | 2 | 0 | 3 | — | Magic 80 |
+| Midas Band | 20 | 22 | 16 | — | — |
 | Platinum Diamond Ring | 6 | 5 | 7 | — | — |
 | Platinum Emerald Ring | 4 | 0 | 4 | — | — |
 | Platinum Ring | 3 | 3 | 3 | — | — |
